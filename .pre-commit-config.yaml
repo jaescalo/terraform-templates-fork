@@ -34,6 +34,9 @@ repos:
       - id: terraform-docs-go
         args: [./new-edns]
         stages: [pre-commit]
+      - id: terraform-docs-go
+        args: [./new-dom]
+        stages: [pre-commit]
           
 
   - repo: https://github.com/antonbabenko/pre-commit-terraform
